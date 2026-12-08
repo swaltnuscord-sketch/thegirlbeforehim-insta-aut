@@ -1,1 +1,5 @@
-2026-12-08T21:06:45Z
+day=23
+slot=4
+post_index=158
+scheduled_at_est=2026-12-08T18:30:00
+triggered_at_utc=2026-12-08T23:15:00Z

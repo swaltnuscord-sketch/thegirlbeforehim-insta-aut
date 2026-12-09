@@ -1,5 +1,5 @@
 day=23
-slot=5
-post_index=159
-scheduled_at_est=2026-12-08T21:00:00
-triggered_at_utc=2026-12-09T02:13:00Z
+slot=6
+post_index=160
+scheduled_at_est=2026-12-08T22:30:00
+triggered_at_utc=2026-12-09T03:42:00Z
